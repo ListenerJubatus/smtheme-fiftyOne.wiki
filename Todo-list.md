@@ -26,3 +26,9 @@ The theme needs to be feature complete or better in comparison to the current de
 
 ## Online mode
 * Needs to be worked on
+
+## System sounds/music
+Should we have new sounds/music? At least new music maybe.
+
+## ScreenWithMenuElements background
+Taking ideas for a new look
