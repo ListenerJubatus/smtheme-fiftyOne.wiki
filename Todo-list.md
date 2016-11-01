@@ -12,14 +12,14 @@ The theme needs to be feature complete or better in comparison to the current de
 * Shouldn't even be in the code.
 
 ## ScreenSelectPlayMode
-* ~Needs better design~ (Done!)
+* -Needs better design- (Done!)
 
 ## ScreenSelectMusic
-* ~Statistic displays~
+* -Statistic displays-
 * Horizontal difficulty/style picker (see mockups)
 
 ## Transitions
-* ~We need something cooler than a basic fade-out~
+* -We need something cooler than a basic fade-out-
 
 ## Edit mode
 * Needs to be worked on
