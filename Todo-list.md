@@ -3,7 +3,7 @@ The theme needs to be feature complete or better in comparison to the current de
 
 ## ScreenTitleMenu
 * Needs menu.
-* Needs logo (new logo?)
+* ~~Needs logo (new logo?)~~
 
 ## ScreenSelectProfile
 * Needs to be reskinned or redesigned.
@@ -16,7 +16,7 @@ The theme needs to be feature complete or better in comparison to the current de
 
 ## ScreenSelectMusic
 * ~~Statistic displays~~
-* Horizontal difficulty/style picker (see mockups)
+* ~~Horizontal difficulty/style picker (see mockups)~~ Alternate design used
 
 ## Transitions
 * ~~We need something cooler than a basic fade-out~~
@@ -31,4 +31,4 @@ The theme needs to be feature complete or better in comparison to the current de
 Should we have new sounds/music? At least new music maybe.
 
 ## ScreenWithMenuElements background
-Taking ideas for a new look
+~~Taking ideas for a new look~~
