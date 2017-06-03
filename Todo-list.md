@@ -1,6 +1,8 @@
 ## In general
 The theme needs to be feature complete or better in comparison to the current default. Any incomplete screen is fair game at this point. As such, this is not an exhaustive list.
 
+Don't forget, you can help! To maintain the visual style, there are SVGs avaliable of all graphics created to use as a guide.
+
 ## ScreenTitleMenu
 * Needs menu.
 * ~~Needs logo (new logo?)~~
@@ -21,6 +23,9 @@ The theme needs to be feature complete or better in comparison to the current de
 ## Transitions
 * ~~We need something cooler than a basic fade-out~~
 
+## Attract loop
+* Need all the screens from the attract loop done.
+
 ## Edit mode
 * Needs to be worked on
 
@@ -31,4 +36,4 @@ The theme needs to be feature complete or better in comparison to the current de
 Should we have new sounds/music? At least new music maybe.
 
 ## ScreenWithMenuElements background
-~~Taking ideas for a new look~~
+Taking ideas for a new look
