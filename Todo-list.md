@@ -3,8 +3,17 @@ The theme needs to be feature complete or better in comparison to the current de
 
 Don't forget, you can help! To maintain the visual style, there are SVGs avaliable of all graphics created to use as a guide.
 
+## Edit mode
+* Needs to be worked on
+
+## Online mode
+* Needs to be worked on
+
+## System sounds/music
+Should we have new sounds/music? At least new music maybe.
+
 ## ScreenTitleMenu
-* Needs menu.
+* ~~Needs menu.~~
 * ~~Needs logo (new logo?)~~
 
 ## ScreenSelectProfile
@@ -24,16 +33,7 @@ Don't forget, you can help! To maintain the visual style, there are SVGs avaliab
 * ~~We need something cooler than a basic fade-out~~
 
 ## Attract loop
-* Need all the screens from the attract loop done.
-
-## Edit mode
-* Needs to be worked on
-
-## Online mode
-* Needs to be worked on
-
-## System sounds/music
-Should we have new sounds/music? At least new music maybe.
+* ~~Need all the screens from the attract loop done.~~
 
 ## ScreenWithMenuElements background
-Taking ideas for a new look
+* ~~Taking ideas for a new look~~
