@@ -4,10 +4,10 @@ The theme needs to be feature complete or better in comparison to the current de
 Don't forget, you can help! To maintain the visual style, there are SVGs avaliable of all graphics created to use as a guide.
 
 ## Edit mode
-* Needs to be worked on
+* ~~Needs to be worked on~~
 
 ## Online mode
-* Needs to be worked on
+* ~~Needs to be worked on~~
 
 ## System sounds/music
 Should we have new sounds/music? At least new music maybe.
